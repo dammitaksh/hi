@@ -1,3 +1,3 @@
 # hi
 
-Small demo project.
+Small demo project, built with a little help from a pair.
